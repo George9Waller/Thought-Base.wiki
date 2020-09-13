@@ -11,4 +11,4 @@ The login page in the screenshot below demonstrates how to do this.
 ### **Warning** There is no way to recover an account as of yet!
 
 
-![Login Page](![Login](https://user-images.githubusercontent.com/54817483/93029540-7a023d00-f613-11ea-9768-e6d4c1387b95.png))
+![Login Page](https://user-images.githubusercontent.com/54817483/93029540-7a023d00-f613-11ea-9768-e6d4c1387b95.png)
