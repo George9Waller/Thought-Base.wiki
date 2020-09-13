@@ -7,5 +7,5 @@
 
 #### Boards
 * [Board Home Page](https://github.com/George9Waller/SuggestiveMoodBoard/wiki/Board-Home-Page)
-* [New Board](https://github.com/George9Waller/SuggestiveMoodBoard/wiki/New-Board)
+* [New Board](https://github.com/George9Waller/SuggestiveMoodBoard/wiki/Add-Board)
 * [Delete a Board](https://github.com/George9Waller/SuggestiveMoodBoard/wiki/Delete-A-Board)
