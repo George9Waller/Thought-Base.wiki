@@ -17,4 +17,4 @@ The registration page has the following fields:
 **Register** button validates the form and returns the user to log in if successful.  
 **Login** button returns the user to the login page.
 
-![Registration Page](https://github.com/George9Waller/SuggestiveMoodBoard/blob/master/.github/WikiPictures/register.png)
+![Register](https://user-images.githubusercontent.com/54817483/93029544-825a7800-f613-11ea-8c1e-9ddab7378b8a.png)
